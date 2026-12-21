@@ -1,7 +1,5 @@
-# Launcher Terre Commune — Préparation BMC6
+# Launcher Terre Commune
 
-Ce dossier est prêt pour intégrer le launcher adapté à **Better MC [BMC6]** (généré avec Claude) sans modifier la structure du site.
+Téléchargement : [dernière version](https://github.com/Leimmingz/Terre-Commune/releases/latest).
 
-1. Dépose ton manifeste final ou tes notes de release ici.
-2. Vérifie que `server_ip` reste `terrecommune.mintservers.fr` et `loader` sur `NeoForge 26.1.2`.
-3. Mets à jour `channel` lors du passage de `beta-0.9` à `v1.0`.
+`version.json` est lu par le launcher pour signaler une nouvelle version : mets-le à jour à chaque publication.

@@ -1,11 +1,10 @@
 {
   "name": "Terre Commune Launcher",
-  "channel": "beta-0.9",
+  "version": "1.0.0",
   "modpack": "Better MC [BMC6]",
-  "loader": "NeoForge 26.1.2",
+  "loader": "NeoForge 26.1.2.116",
   "server": {
-    "host": "terrecommune.mintservers.fr",
-    "sync": "AutoModpack"
+    "host": "terrecommune.mintservers.fr"
   },
   "discord": "https://discord.gg/aHd763hR8h"
 }

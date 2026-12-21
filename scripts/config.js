@@ -19,9 +19,8 @@ window.TERRE_COMMUNE_CONFIG = {
     mcstatus: "https://mcstatus.io/status/java/terrecommune.mintservers.fr"
   },
   launcher: {
-    status: "En préparation (Claude -> BMC6)",
-    manifestPath: "launcher/terre-commune-launcher.example.json",
-    channel: "beta-0.9"
+    version: "1.0.0",
+    download: "https://github.com/Leimmingz/Terre-Commune/releases/latest"
   },
   modules: {
     automodpack: "ready",

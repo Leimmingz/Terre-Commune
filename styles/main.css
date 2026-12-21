@@ -356,3 +356,8 @@ ul { margin: 0; padding-left: 18px; display: grid; gap: 8px; }
   .reveal { opacity: 1; transform: none; transition: none; }
   .card, button, .btn, .toast { transition: none; }
 }
+
+ol { margin: 0; padding-left: 20px; display: grid; gap: 8px; }
+.card a:not(.btn) { color: var(--accent-strong); }
+.link-card { text-decoration: none; }
+.banner { object-position: center 85%; }

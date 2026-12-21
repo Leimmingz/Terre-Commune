@@ -10,8 +10,8 @@
   <meta property="og:title" content="Terre Commune — Portail Serveur (Bêta v0.9)" />
   <meta property="og:description" content="Better MC [BMC6] (NeoForge 26.1.2) · IP : terrecommune.mintservers.fr" />
   <meta property="og:url" content="https://leimmingz.github.io/Terre-Commune/" />
-  <meta property="og:image" content="https://leimmingz.github.io/Terre-Commune/assets/banner.png" />
-  <link rel="icon" href="assets/logo.png" />
+  <meta property="og:image" content="https://leimmingz.github.io/Terre-Commune/assets/banner.jpg" />
+  <link rel="icon" href="assets/logo-web.png" />
   <link rel="stylesheet" href="styles/main.css" />
 </head>
 <body>
@@ -19,13 +19,13 @@
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="index.html">
-        <img src="assets/logo.png" alt="Logo Terre Commune" />
+        <img src="assets/logo-web.png" alt="Logo Terre Commune" />
         <span>Terre Commune</span>
       </a>
       <button id="nav-toggle" class="burger" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
       <nav id="main-nav" class="nav" aria-label="Navigation principale">
         <a href="index.html" aria-current="page">Accueil</a>
-        <a href="pages/connexion.html">Connexion & Launcher</a>
+        <a href="pages/connexion.html">Connexion &amp; Launcher</a>
         <a href="pages/mods.html">Mods & Sync</a>
         <a href="pages/regles-erreurs.html">Règles & Erreurs</a>
         <a href="pages/changelog.html">Versions</a>
@@ -34,9 +34,9 @@
   </header>
 
   <section class="hero">
-    <img src="assets/banner.png" alt="Bannière Terre Commune" class="banner" />
+    <img src="assets/banner.jpg" alt="Bannière Terre Commune" class="banner" />
     <div class="hero-overlay">
-      <img src="assets/logo.png" alt="Logo Terre Commune" class="logo" />
+      <img src="assets/logo-web.png" alt="Logo Terre Commune" class="logo" />
       <div>
         <div class="title-row">
           <h1>Terre Commune</h1>
@@ -71,10 +71,19 @@
       <div id="status-error" class="error-box" hidden></div>
     </section>
 
+    <section class="card reveal">
+      <h2>Rejoindre le serveur</h2>
+      <p class="muted">Le launcher Terre Commune installe Java, Minecraft, NeoForge et les mods à ta place.</p>
+      <div class="ip-actions" style="margin-top:12px;">
+        <a class="btn" href="https://github.com/Leimmingz/Terre-Commune/releases/latest" target="_blank" rel="noopener">Télécharger le launcher (Windows)</a>
+        <a class="btn secondary" href="pages/connexion.html">Comment l'installer</a>
+      </div>
+    </section>
+
     <section class="grid">
       <a class="card link-card interactive reveal" href="pages/connexion.html">
         <h2>Connexion &amp; Launcher</h2>
-        <p>Préparation du launcher BMC6 (Claude), certificat AutoModpack et vocal.</p>
+        <p>Installer le launcher, valider le certificat AutoModpack et régler le vocal.</p>
       </a>
       <a class="card link-card interactive reveal" href="pages/mods.html">
         <h2>Mods &amp; Sync</h2>
