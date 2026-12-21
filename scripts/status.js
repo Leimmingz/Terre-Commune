@@ -17,7 +17,6 @@ const copyBtn = document.getElementById("copy-ip");
 const refreshBtn = document.getElementById("refresh-status");
 const footerVersionEl = document.getElementById("site-version");
 
-// Applique la version du site (ex. Bêta v0.9 -> passe en v1.0 quand prêt)
 const formattedVersion = `${SITE_VERSION.stage} ${SITE_VERSION.number}`.trim();
 document.querySelectorAll("[data-version-label]").forEach((el) => {
   el.textContent = formattedVersion;
