@@ -1,6 +1,8 @@
 {
   "announcement": { "enabled": false, "message": "", "color": "warn" },
   "web": { "url": "https://leimmingz.github.io/Terre-Commune/", "label": "Portail Terre Commune" },
+  "events": [],
+  "discord": { "app_id": "1584669680335847556" },
   "whats_new": [
     "Bienvenue sur Terre Commune, le serveur communautaire",
     "Better MC [BMC6] installé et mis à jour automatiquement",
