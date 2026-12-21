@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Premiers pas — Terre Commune</title>
+  <meta name="theme-color" content="#5fa36a" />
+  <link rel="icon" href="../assets/logo-web.png" />
+  <link rel="stylesheet" href="../styles/main.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <img src="../assets/logo-web.png" alt="Logo Terre Commune" />
+        <span>Terre Commune</span>
+      </a>
+      <button id="nav-toggle" class="burger" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav id="main-nav" class="nav" aria-label="Navigation principale">
+        <a href="../index.html">Accueil</a>
+        <a href="../pages/connexion.html">Connexion &amp; Launcher</a>
+        <a href="../pages/guide.html" aria-current="page">Premiers pas</a>
+        <a href="../pages/mods.html">Mods & Sync</a>
+        <a href="../pages/regles-erreurs.html">Règles & Erreurs</a>
+        <a href="../pages/changelog.html">Versions</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero compact">
+    <img src="../assets/banner.jpg" alt="" class="banner" />
+    <div class="hero-overlay">
+      <div>
+        <div class="title-row">
+          <h1>Premiers pas</h1>
+          <span class="version-pill" data-version-label>Bêta v0.9</span>
+        </div>
+        <p>Quoi faire quand tu arrives sur le serveur.</p>
+      </div>
+    </div>
+  </section>
+
+  <main id="main" class="container">
+    <section class="card reveal">
+      <h2>1. Ta première journée</h2>
+      <ol>
+        <li>Récupère du bois et de la pierre, puis fabrique tes outils.</li>
+        <li>Trouve à manger et pose un lit.</li>
+        <li>Choisis un endroit pour ta base, pas collé à celle d’un autre joueur.</li>
+        <li>Sur la carte (<strong>M</strong>), crée un point de repère pour ta base (<strong>B</strong> pour en ajouter un).</li>
+      </ol>
+    </section>
+    <section class="card reveal">
+      <h2>2. Protège ta base</h2>
+      <ul>
+        <li>Le serveur a <strong>Open Parties and Claims</strong> : tu peux réserver les chunks de ta base depuis la carte.</li>
+        <li>Joue avec des amis ? Créez un groupe pour partager la protection.</li>
+      </ul>
+    </section>
+    <section class="card reveal">
+      <h2>3. Prépare-toi à explorer</h2>
+      <ul>
+        <li>Les <strong>Waystones</strong> permettent de te téléporter entre les lieux que tu as activés.</li>
+        <li>Fabrique un <strong>sac à dos</strong> pour rapporter plus de butin.</li>
+        <li>Si tu meurs, cherche ton <strong>corps</strong> : il garde tes affaires.</li>
+        <li>Dans la liste d’objets, survole-en un et appuie sur <strong>R</strong> pour voir sa recette, <strong>U</strong> pour voir à quoi il sert.</li>
+      </ul>
+    </section>
+    <section class="card reveal">
+      <h2>4. Ensuite, à toi de choisir</h2>
+      <ul>
+        <li>Visiter les donjons et les nombreuses structures.</li>
+        <li>Aller dans le Nether, puis dans l’End et ses villes agrandies.</li>
+        <li>Découvrir <strong>Aether II</strong>, une dimension dans le ciel (encore en version alpha).</li>
+        <li>Construire avec les autres : un village, des routes, un marché.</li>
+      </ul>
+    </section>
+    <section class="card reveal">
+      <h2>Parler avec les autres</h2>
+      <ul>
+        <li>Chat vocal de proximité : <strong>V</strong> ouvre ses réglages, <strong>N</strong> le coupe.</li>
+        <li>Un bug ? Écris dans le salon <strong>bug</strong> du <a data-discord-link href="https://discord.gg/aHd763hR8h" target="_blank" rel="noopener">Discord</a> ou utilise <strong>Aide</strong> dans le launcher.</li>
+      </ul>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>Terre Commune — Better MC [BMC6] (NeoForge 26.1.2)</span>
+      <span id="site-version" class="version-note">Version Bêta v0.9</span>
+    </div>
+  </footer>
+  <script src="../scripts/config.js" defer></script>
+  <script src="../scripts/ui.js" defer></script>
+  <script src="../scripts/status.js" defer></script>
+</body>
+</html>
