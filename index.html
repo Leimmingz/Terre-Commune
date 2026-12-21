@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Terre Commune — Portail Serveur</title>
+  <title>Terre Commune — Portail Serveur (Bêta)</title>
   <link rel="icon" href="assets/logo.png" />
   <link rel="stylesheet" href="styles/main.css" />
 </head>
@@ -12,9 +12,12 @@
     <img src="assets/banner.png" alt="Bannière Terre Commune" class="banner" />
     <div class="hero-overlay">
       <img src="assets/logo.png" alt="Logo Terre Commune" class="logo" />
-      <div>
-        <h1>Terre Commune</h1>
-        <p>Serveur communautaire entre potes — Better MC [BMC6]</p>
+      <div class="hero-text">
+        <div class="title-row">
+          <h1>Terre Commune</h1>
+          <span class="version-pill" data-version-label>Bêta v0.9</span>
+        </div>
+        <p>Serveur communautaire entre potes — Better MC [BMC6] (NeoForge 26.1.2)</p>
       </div>
     </div>
   </header>
@@ -22,44 +25,70 @@
   <main class="container">
     <section class="card status-card">
       <div class="status-row">
-        <span id="status-badge" class="badge offline">Vérification...</span>
+        <div class="status-left">
+          <span id="status-badge" class="badge offline">Vérification...</span>
+          <span id="motd-text" class="muted motd"></span>
+        </div>
         <strong id="player-count">-- / -- joueurs</strong>
       </div>
+
       <div class="ip-row">
         <code id="server-ip">terrecommune.mintservers.fr</code>
-        <button id="copy-ip" type="button">Copier l'IP</button>
+        <div class="ip-actions">
+          <button id="copy-ip" type="button">Copier l'IP</button>
+          <button id="refresh-status" type="button" class="secondary">Actualiser</button>
+        </div>
       </div>
+
       <p id="player-list" class="muted">Joueurs en ligne : —</p>
+      <p id="server-meta" class="muted small"></p>
     </section>
 
     <section class="grid">
-      <a class="card link-card" href="https://discord.gg/aHd763hR8h" target="_blank" rel="noopener">
+      <a class="card link-card" href="https://discord.gg/TON_INVITE" target="_blank" rel="noopener">
         <h2>Discord</h2>
-        <p>Vocal, annonces, chat synchro et support.</p>
+        <p>Vocal, annonces, chat synchro (Bridge) et soirées (Apollo).</p>
       </a>
       <a class="card link-card" href="https://www.curseforge.com/minecraft/modpacks/better-mc-bmc6" target="_blank" rel="noopener">
         <h2>Modpack BMC6</h2>
-        <p>Page CurseForge du pack (NeoForge 26.1.2).</p>
+        <p>Page CurseForge du pack v12 (Minecraft 26.1.2).</p>
       </a>
-      <a class="card link-card" href="https://mcstatus.io/" target="_blank" rel="noopener">
-        <h2>Statut externe</h2>
-        <p>Vérification alternative sur MCStatus.io.</p>
+      <a class="card link-card" href="https://mcstatus.io/status/java/terrecommune.mintservers.fr" target="_blank" rel="noopener">
+        <h2>MCStatus.io</h2>
+        <p>Vérification externe détaillée et webhooks.</p>
       </a>
       <a class="card link-card" href="#guide">
         <h2>Connexion rapide</h2>
-        <p>Launcher, voice chat et règles courtes.</p>
+        <p>Launcher, Simple Voice Chat et règles courtes.</p>
       </a>
     </section>
 
-    <section id="guide" class="card">
-      <h2>Infos pratiques</h2>
-      <ul>
-        <li>Installe le profil <strong>Better MC [BMC6]</strong> puis laisse la synchro/mods se mettre à jour.</li>
-        <li>Active <strong>Simple Voice Chat</strong> dans tes réglages audio avant de lancer.</li>
-        <li>Pas de grief ni de prise de tête : on pose ses bases et on avance ensemble.</li>
-      </ul>
+    <section class="grid two-col">
+      <section id="guide" class="card">
+        <h2>Infos pratiques</h2>
+        <ul>
+          <li>Installe le profil <strong>Better MC [BMC6]</strong> puis laisse la synchro/mods se mettre à jour.</li>
+          <li>Vérifie <strong>Simple Voice Chat</strong> dans tes réglages audio avant de lancer.</li>
+          <li>Pas de grief ni de prise de tête : on pose ses bases et on avance ensemble.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Notes de version</h2>
+        <ul class="changelog">
+          <li><strong>Bêta v0.9</strong> — Portail initial, statut live MCStatus.io, bouton copier IP et badge bêta.</li>
+          <li><strong>À venir (v1.0)</strong> — Synchro Bridge finale, réglages ServerCore propres et guide AutoModpack.</li>
+        </ul>
+      </section>
     </section>
   </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>Terre Commune — Portail communautaire</span>
+      <span id="site-version" class="version-note">Version Bêta v0.9 (en cours de finition)</span>
+    </div>
+  </footer>
 
   <script src="scripts/status.js" defer></script>
 </body>
