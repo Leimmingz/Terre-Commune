@@ -1,4 +1,4 @@
-const SERVER_ADDRESS = "PLAY.TON-SERVEUR.COM"; // Remplace par ton IP ou domaine (avec :port si besoin)
+const SERVER_ADDRESS = "terrecommune.mintservers.fr"; // Remplace par ton IP ou domaine (avec :port si besoin)
 const API_URL = `https://api.mcstatus.io/v2/status/java/${encodeURIComponent(SERVER_ADDRESS)}`;
 
 const badge = document.getElementById("status-badge");
