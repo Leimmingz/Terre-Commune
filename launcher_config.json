@@ -1,0 +1,16 @@
+{
+  "announcement": { "enabled": false, "message": "", "color": "warn" },
+  "web": { "url": "https://leimmingz.github.io/Terre-Commune/", "label": "Portail Terre Commune" },
+  "whats_new": [
+    "Bienvenue sur Terre Commune, le serveur communautaire",
+    "Better MC [BMC6] installé et mis à jour automatiquement",
+    "Java 25 installé automatiquement si ta machine n’en a pas",
+    "Pas de grief ni de prise de tête : on avance ensemble"
+  ],
+  "server": { "host": "terrecommune.mintservers.fr", "port": 25565, "display_name": "Terre Commune" },
+  "links": {
+    "discord": "https://discord.gg/aHd763hR8h",
+    "site": "https://leimmingz.github.io/Terre-Commune/",
+    "github": "https://github.com/Leimmingz/Terre-Commune"
+  }
+}

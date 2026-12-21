@@ -3,93 +3,132 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Terre Commune — Portail Serveur (Bêta)</title>
+  <title>Terre Commune — Portail Serveur (Bêta v0.9)</title>
+  <meta name="description" content="Portail communautaire Terre Commune (Better MC [BMC6] / NeoForge 26.1.2). Statut live, IP, Launcher, Discord et codes d'erreur." />
+  <meta name="theme-color" content="#5fa36a" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Terre Commune — Portail Serveur (Bêta v0.9)" />
+  <meta property="og:description" content="Better MC [BMC6] (NeoForge 26.1.2) · IP : terrecommune.mintservers.fr" />
+  <meta property="og:url" content="https://leimmingz.github.io/Terre-Commune/" />
+  <meta property="og:image" content="https://leimmingz.github.io/Terre-Commune/assets/banner.png" />
   <link rel="icon" href="assets/logo.png" />
   <link rel="stylesheet" href="styles/main.css" />
 </head>
 <body>
-  <header class="hero">
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.png" alt="Logo Terre Commune" />
+        <span>Terre Commune</span>
+      </a>
+      <button id="nav-toggle" class="burger" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav id="main-nav" class="nav" aria-label="Navigation principale">
+        <a href="index.html" aria-current="page">Accueil</a>
+        <a href="pages/connexion.html">Connexion & Launcher</a>
+        <a href="pages/mods.html">Mods & Sync</a>
+        <a href="pages/regles-erreurs.html">Règles & Erreurs</a>
+        <a href="pages/changelog.html">Versions</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
     <img src="assets/banner.png" alt="Bannière Terre Commune" class="banner" />
     <div class="hero-overlay">
       <img src="assets/logo.png" alt="Logo Terre Commune" class="logo" />
-      <div class="hero-text">
+      <div>
         <div class="title-row">
           <h1>Terre Commune</h1>
           <span class="version-pill" data-version-label>Bêta v0.9</span>
         </div>
-        <p>Serveur communautaire entre potes — Better MC [BMC6] (NeoForge 26.1.2)</p>
+        <p>Serveur communautaire entre potes — Better MC [BMC6] (NeoForge 26.1.2). AutoModpack prêt, Bridge &amp; ServerCore en cours de finition.</p>
       </div>
     </div>
-  </header>
+  </section>
 
-  <main class="container">
-    <section class="card status-card">
+  <main id="main" class="container">
+    <section class="card reveal">
       <div class="status-row">
         <div class="status-left">
-          <span id="status-badge" class="badge offline">Vérification...</span>
-          <span id="motd-text" class="muted motd"></span>
+          <span id="status-badge" class="badge pending">Vérification...</span>
+          <span id="motd-text" class="muted"></span>
         </div>
         <strong id="player-count">-- / -- joueurs</strong>
       </div>
 
       <div class="ip-row">
-        <code id="server-ip">terrecommune.mintservers.fr</code>
+        <code id="server-ip" class="ip-box">terrecommune.mintservers.fr</code>
         <div class="ip-actions">
           <button id="copy-ip" type="button">Copier l'IP</button>
           <button id="refresh-status" type="button" class="secondary">Actualiser</button>
+          <a class="btn secondary" data-mcstatus-link href="https://mcstatus.io/status/java/terrecommune.mintservers.fr" target="_blank" rel="noopener">MCStatus.io</a>
         </div>
       </div>
 
-      <p id="player-list" class="muted">Joueurs en ligne : —</p>
-      <p id="server-meta" class="muted small"></p>
+      <p id="player-list" class="muted" style="margin-top:12px;">Joueurs en ligne : —</p>
+      <p id="server-meta" class="muted small" style="margin-top:4px;"></p>
+      <div id="status-error" class="error-box" hidden></div>
     </section>
 
     <section class="grid">
-      <a class="card link-card" href="https://discord.gg/aHd763hR8h" target="_blank" rel="noopener">
-        <h2>Discord</h2>
-        <p>Vocal, annonces, chat synchro (Bridge) et soirées (Apollo).</p>
+      <a class="card link-card interactive reveal" href="pages/connexion.html">
+        <h2>Connexion &amp; Launcher</h2>
+        <p>Préparation du launcher BMC6 (Claude), certificat AutoModpack et vocal.</p>
       </a>
-      <a class="card link-card" href="https://www.curseforge.com/minecraft/modpacks/better-mc-bmc6" target="_blank" rel="noopener">
-        <h2>Modpack BMC6</h2>
-        <p>Page CurseForge du pack v12 (Minecraft 26.1.2).</p>
+      <a class="card link-card interactive reveal" href="pages/mods.html">
+        <h2>Mods &amp; Sync</h2>
+        <p>AutoModpack prêt, Simple Voice Chat, EMI, Bridge et ServerCore.</p>
       </a>
-      <a class="card link-card" href="https://mcstatus.io/status/java/terrecommune.mintservers.fr" target="_blank" rel="noopener">
-        <h2>MCStatus.io</h2>
-        <p>Vérification externe détaillée et webhooks.</p>
+      <a class="card link-card interactive reveal" href="pages/regles-erreurs.html">
+        <h2>Règles &amp; Codes d'erreur</h2>
+        <p>Esprit du serveur et diagnostic complet (ERR_OFFLINE, SVC, AMP).</p>
       </a>
-      <a class="card link-card" href="#guide">
-        <h2>Connexion rapide</h2>
-        <p>Launcher, Simple Voice Chat et règles courtes.</p>
+      <a class="card link-card interactive reveal" href="pages/changelog.html">
+        <h2>Versions &amp; Roadmap</h2>
+        <p>Bêta v0.9 actuelle et checklist de passage en v1.0.</p>
       </a>
     </section>
 
     <section class="grid two-col">
-      <section id="guide" class="card">
-        <h2>Infos pratiques</h2>
+      <section class="card reveal">
+        <h2>Accès rapides</h2>
+        <div class="ip-actions" style="margin-bottom:12px;">
+          <a class="btn" data-discord-link href="https://discord.gg/aHd763hR8h" target="_blank" rel="noopener">Discord Terre Commune</a>
+          <a class="btn secondary" data-curseforge-link href="https://www.curseforge.com/minecraft/modpacks/better-mc-bmc6" target="_blank" rel="noopener">CurseForge BMC6</a>
+        </div>
         <ul>
-          <li>Installe le profil <strong>Better MC [BMC6]</strong> puis laisse la synchro/mods se mettre à jour.</li>
-          <li>Vérifie <strong>Simple Voice Chat</strong> dans tes réglages audio avant de lancer.</li>
-          <li>Pas de grief ni de prise de tête : on pose ses bases et on avance ensemble.</li>
+          <li><strong>AutoModpack :</strong> actif et prêt côté serveur.</li>
+          <li><strong>En attente v1.0 :</strong> Bridge Discord et réglages ServerCore.</li>
         </ul>
       </section>
 
-      <section class="card">
-        <h2>Notes de version</h2>
-        <ul class="changelog">
-          <li><strong>Bêta v0.9</strong> — Portail initial, statut live MCStatus.io, bouton copier IP, lien Discord et badge bêta.</li>
-          <li><strong>À venir (v1.0)</strong> — Synchro Bridge finale, réglages ServerCore propres et guide AutoModpack.</li>
-        </ul>
+      <section class="card reveal">
+        <h2>État des composants</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Module</th><th>État</th></tr></thead>
+            <tbody>
+              <tr><td>AutoModpack</td><td><span class="badge online">Prêt</span></td></tr>
+              <tr><td>EMI (recettes)</td><td><span class="badge online">OK</span></td></tr>
+              <tr><td>Simple Voice Chat</td><td><span class="badge warn">À vérifier</span></td></tr>
+              <tr><td>Bridge &amp; ServerCore</td><td><span class="badge pending">En attente</span></td></tr>
+            </tbody>
+          </table>
+        </div>
       </section>
     </section>
   </main>
 
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
   <footer class="footer">
     <div class="footer-inner">
-      <span>Terre Commune — Portail communautaire</span>
-      <span id="site-version" class="version-note">Version Bêta v0.9 (en cours de finition)</span>
+      <span>Terre Commune — Better MC [BMC6] (NeoForge 26.1.2)</span>
+      <span id="site-version" class="version-note">Version Bêta v0.9</span>
     </div>
   </footer>
-
+  <script src="scripts/config.js" defer></script>
+  <script src="scripts/ui.js" defer></script>
   <script src="scripts/status.js" defer></script>
 </body>
 </html>

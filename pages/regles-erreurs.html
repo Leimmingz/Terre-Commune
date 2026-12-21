@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Règles &amp; Codes d'erreur — Terre Commune</title>
+  <meta name="theme-color" content="#5fa36a" />
+  <link rel="icon" href="../assets/logo.png" />
+  <link rel="stylesheet" href="../styles/main.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <img src="../assets/logo.png" alt="Logo Terre Commune" />
+        <span>Terre Commune</span>
+      </a>
+      <button id="nav-toggle" class="burger" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav id="main-nav" class="nav" aria-label="Navigation principale">
+        <a href="../index.html">Accueil</a>
+        <a href="../pages/connexion.html">Connexion & Launcher</a>
+        <a href="../pages/mods.html">Mods & Sync</a>
+        <a href="../pages/regles-erreurs.html" aria-current="page">Règles & Erreurs</a>
+        <a href="../pages/changelog.html">Versions</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero compact">
+    <img src="../assets/banner.png" alt="" class="banner" />
+    <div class="hero-overlay">
+      <div>
+        <div class="title-row">
+          <h1>Règles &amp; Codes d'erreur</h1>
+          <span class="version-pill" data-version-label>Bêta v0.9</span>
+        </div>
+        <p>Cadre communautaire et catalogue de diagnostic rapide.</p>
+      </div>
+    </div>
+  </section>
+
+  <main id="main" class="container">
+    <section class="card reveal">
+      <h2>Règles courtes</h2>
+      <ul>
+        <li>Respect des bases et des coffres : aucun grief.</li>
+        <li>Prévenir sur Discord avant les gros tests/redstone côté serveur.</li>
+      </ul>
+    </section>
+
+    <section class="card reveal">
+      <h2>Catalogue des codes d'erreur</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Code</th><th>Cause probable</th><th>Action</th></tr></thead>
+          <tbody>
+            <tr id="err_offline"><td><code>ERR_OFFLINE</code></td><td>Serveur arrêté, en boot ou crash</td><td>Vérifier la console MintServers et relancer.</td></tr>
+            <tr id="err_http"><td><code>ERR_HTTP</code></td><td>Réponse anormale de l'API MCStatus</td><td>Réessayer ou ouvrir MCStatus.io.</td></tr>
+            <tr id="err_timeout"><td><code>ERR_TIMEOUT</code></td><td>API lente / latence</td><td>Cliquer sur Actualiser.</td></tr>
+            <tr id="err_network"><td><code>ERR_NETWORK</code></td><td>Blocage réseau / navigateur</td><td>Tester en navigation privée.</td></tr>
+            <tr id="err_svc"><td><code>ERR_SVC</code></td><td>Voice chat non connecté / UDP</td><td>Vérifier le port UDP et les réglages audio.</td></tr>
+            <tr id="err_amp_cmd"><td><code>ERR_AMP_CMD</code></td><td>Commande console refusée</td><td>Exécuter <code>/automodpack</code> en jeu avec OP.</td></tr>
+            <tr id="err_clipboard"><td><code>ERR_CLIPBOARD</code></td><td>Presse-papiers bloqué</td><td>Copier <code>terrecommune.mintservers.fr</code> manuellement.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>Terre Commune — Better MC [BMC6] (NeoForge 26.1.2)</span>
+      <span id="site-version" class="version-note">Version Bêta v0.9</span>
+    </div>
+  </footer>
+  <script src="../scripts/config.js" defer></script>
+  <script src="../scripts/ui.js" defer></script>
+  <script src="../scripts/status.js" defer></script>
+</body>
+</html>

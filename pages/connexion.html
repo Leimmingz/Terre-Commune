@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Connexion &amp; Launcher — Terre Commune</title>
+  <meta name="theme-color" content="#5fa36a" />
+  <link rel="icon" href="../assets/logo.png" />
+  <link rel="stylesheet" href="../styles/main.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <img src="../assets/logo.png" alt="Logo Terre Commune" />
+        <span>Terre Commune</span>
+      </a>
+      <button id="nav-toggle" class="burger" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav id="main-nav" class="nav" aria-label="Navigation principale">
+        <a href="../index.html">Accueil</a>
+        <a href="../pages/connexion.html" aria-current="page">Connexion & Launcher</a>
+        <a href="../pages/mods.html">Mods & Sync</a>
+        <a href="../pages/regles-erreurs.html">Règles & Erreurs</a>
+        <a href="../pages/changelog.html">Versions</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero compact">
+    <img src="../assets/banner.png" alt="" class="banner" />
+    <div class="hero-overlay">
+      <div>
+        <div class="title-row">
+          <h1>Connexion &amp; Launcher</h1>
+          <span class="version-pill" data-version-label>Bêta v0.9</span>
+        </div>
+        <p>Checklist de connexion et emplacement réservé pour ton launcher BMC6 (généré avec Claude).</p>
+      </div>
+    </div>
+  </section>
+
+  <main id="main" class="container">
+    <section class="card reveal">
+      <h2>1. Préparation Launcher (Claude → BMC6)</h2>
+      <p class="muted">Le dépôt intègre déjà <code>launcher/terre-commune-launcher.example.json</code> et <code>launcher/README.md</code> pour brancher ton launcher sans casser le site.</p>
+      <ul style="margin-top:12px;">
+        <li>Vérifie l'IP cible : <code>terrecommune.mintservers.fr</code>.</li>
+        <li>Vérifie le loader : <strong>NeoForge 26.1.2</strong> / profil <strong>Better MC [BMC6]</strong>.</li>
+        <li>Conserve <strong>AutoModpack</strong> pour la synchronisation différentielle des mods.</li>
+      </ul>
+    </section>
+
+    <section class="grid two-col">
+      <section class="card reveal">
+        <h2>2. Certificate Verification</h2>
+        <ul>
+          <li>À la première synchro, colle l'empreinte partagée sur Discord puis clique sur <strong>Verify</strong>.</li>
+          <li>Si l'écran ne réapparaît plus, vérifie le <em>pin</em> dans Modifier le serveur.</li>
+        </ul>
+      </section>
+      <section class="card reveal">
+        <h2>3. Simple Voice Chat</h2>
+        <ul>
+          <li>Ouvre les réglages audio en jeu et contrôle micro / casque.</li>
+          <li>Si l'icône reste barrée en rouge, voir <a href="regles-erreurs.html#err_svc">ERR_SVC</a>.</li>
+        </ul>
+      </section>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>Terre Commune — Better MC [BMC6] (NeoForge 26.1.2)</span>
+      <span id="site-version" class="version-note">Version Bêta v0.9</span>
+    </div>
+  </footer>
+  <script src="../scripts/config.js" defer></script>
+  <script src="../scripts/ui.js" defer></script>
+  <script src="../scripts/status.js" defer></script>
+</body>
+</html>
