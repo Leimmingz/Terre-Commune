@@ -4,13 +4,13 @@
 
 **Serveur Minecraft communautaire — Better MC [BMC6], Minecraft 26.1.2, NeoForge**
 
-[Site](https://leimmingz.github.io/Terre-Commune/) · [Télécharger le launcher](https://github.com/Leimmingz/Terre-Commune/releases/latest) · [Discord](https://discord.gg/aHd763hR8h) · [Statut](https://mcstatus.io/status/java/terrecommune.mintservers.fr)
+[Site](https://leimmingz.github.io/Terre-Commune/) · [Télécharger le launcher](https://github.com/Leimmingz/Terre-Commune/releases/latest/download/TerreCommune.Launcher.exe) · [Discord](https://discord.gg/aHd763hR8h) · [Statut](https://mcstatus.io/status/java/terrecommune.mintservers.fr)
 
 </div>
 
 ## Rejoindre
 
-1. [Télécharge le launcher](https://github.com/Leimmingz/Terre-Commune/releases/latest) (Windows) et installe-le.
+1. [Télécharge le launcher](https://github.com/Leimmingz/Terre-Commune/releases/latest/download/TerreCommune.Launcher.exe) (Windows) et installe-le.
 2. Connecte ton compte Microsoft, puis clique sur **JOUER**.
 
 Adresse du serveur : `terrecommune.mintservers.fr`

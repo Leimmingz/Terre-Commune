@@ -20,7 +20,7 @@ window.TERRE_COMMUNE_CONFIG = {
   },
   launcher: {
     version: "1.0.0",
-    download: "https://github.com/Leimmingz/Terre-Commune/releases/latest"
+    download: "https://github.com/Leimmingz/Terre-Commune/releases/latest/download/TerreCommune.Launcher.exe"
   },
   modules: {
     automodpack: "ready",
