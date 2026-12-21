@@ -19,7 +19,7 @@ window.TERRE_COMMUNE_CONFIG = {
     mcstatus: "https://mcstatus.io/status/java/terrecommune.mintservers.fr"
   },
   launcher: {
-    version: "1.0.0",
+    version: "1.1.0",
     download: "https://github.com/Leimmingz/Terre-Commune/releases/latest/download/TerreCommune.Launcher.exe"
   },
   modules: {
