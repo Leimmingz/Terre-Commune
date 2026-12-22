@@ -3,7 +3,7 @@
   const site = cfg.site || {};
   const links = cfg.links || {};
 
-  const formattedVersion = `${site.stage || "Bêta"} ${site.number || "v0.9"}`.trim();
+  const formattedVersion = `${site.stage ?? ""} ${site.number || "v1.0"}`.trim();
   document.querySelectorAll("[data-version-label]").forEach((el) => {
     el.textContent = formattedVersion;
   });

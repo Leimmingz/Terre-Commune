@@ -1,9 +1,9 @@
 window.TERRE_COMMUNE_CONFIG = {
   site: {
     name: "Terre Commune",
-    stage: "Bêta",
-    number: "v0.9",
-    note: "en attente de Bridge & ServerCore",
+    stage: "",
+    number: "v1.0",
+    note: "",
     url: "https://leimmingz.github.io/Terre-Commune/"
   },
   server: {
@@ -16,17 +16,17 @@ window.TERRE_COMMUNE_CONFIG = {
   links: {
     discord: "https://discord.gg/aHd763hR8h",
     curseforge: "https://www.curseforge.com/minecraft/modpacks/better-mc-bmc6",
-    mcstatus: "https://mcstatus.io/status/java/terrecommune.mintservers.fr"
+    mcstatus: "https://s.mcstatus.io/terre-commune-statut"
   },
   launcher: {
-    version: "1.1.1",
+    version: "1.2.0",
     download: "https://github.com/Leimmingz/Terre-Commune/releases/latest/download/TerreCommune.Launcher.exe"
   },
   modules: {
     automodpack: "ready",
-    voicechat: "check",
+    voicechat: "ready",
     emi: "ready",
-    bridge: "pending",
-    servercore: "pending"
+    bridge: "ready",
+    servercore: "ready"
   }
 };

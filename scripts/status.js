@@ -86,7 +86,7 @@
         if (listEl) listEl.textContent = "Le serveur ne répond pas (boot, maintenance ou arrêt).";
         if (metaEl) metaEl.textContent = "";
         if (motdEl) motdEl.textContent = "";
-        setError("ERR_OFFLINE", "Serveur injoignable", "Vérifie la console MintServers (Bridge/ServerCore ou redémarrage en cours).");
+        setError("ERR_OFFLINE", "Serveur injoignable", "Les coupures et les redémarrages sont annoncés sur la page de statut.");
       }
     } catch (err) {
       clearTimeout(timer);
@@ -98,7 +98,7 @@
       if (isTimeout) {
         setError("ERR_TIMEOUT", "Timeout API", `Aucune réponse sous ${Math.round(timeoutMs / 1000)}s.`);
       } else {
-        setError("ERR_NETWORK", "Réseau / CORS", "Vérifie ta connexion ou consulte MCStatus.io directement.");
+        setError("ERR_NETWORK", "Réseau / CORS", "Vérifie ta connexion ou ouvre la page de statut.");
       }
     }
   }

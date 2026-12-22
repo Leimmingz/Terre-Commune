@@ -4,7 +4,7 @@
 
 **Serveur Minecraft communautaire — Better MC [BMC6], Minecraft 26.1.2, NeoForge**
 
-[Site](https://leimmingz.github.io/Terre-Commune/) · [Télécharger le launcher](https://github.com/Leimmingz/Terre-Commune/releases/latest/download/TerreCommune.Launcher.exe) · [Discord](https://discord.gg/aHd763hR8h) · [Statut](https://mcstatus.io/status/java/terrecommune.mintservers.fr)
+[Site](https://leimmingz.github.io/Terre-Commune/) · [Télécharger le launcher](https://github.com/Leimmingz/Terre-Commune/releases/latest/download/TerreCommune.Launcher.exe) · [Discord](https://discord.gg/aHd763hR8h) · [Statut](https://s.mcstatus.io/terre-commune-statut)
 
 </div>
 

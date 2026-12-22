@@ -24,6 +24,7 @@
         <a href="../pages/mods.html">Mods & Sync</a>
         <a href="../pages/regles-erreurs.html">Règles & Erreurs</a>
         <a href="../pages/changelog.html">Versions</a>
+        <a data-mcstatus-link href="https://s.mcstatus.io/terre-commune-statut" target="_blank" rel="noopener">Statut</a>
       </nav>
     </div>
   </header>
@@ -34,7 +35,7 @@
       <div>
         <div class="title-row">
           <h1>Connexion &amp; Launcher</h1>
-          <span class="version-pill" data-version-label>Bêta v0.9</span>
+          <span class="version-pill" data-version-label>v1.0</span>
         </div>
         <p>Du téléchargement à ta première partie.</p>
       </div>
@@ -47,10 +48,15 @@
       <ol>
         <li><a href="https://github.com/Leimmingz/Terre-Commune/releases/latest/download/TerreCommune.Launcher.exe">Télécharge <code>TerreCommune.Launcher</code></a> (le fichier <code>.exe</code>).</li>
         <li>Lance-le. Si Windows affiche « Windows a protégé votre ordinateur », clique sur <strong>Informations complémentaires</strong> puis <strong>Exécuter quand même</strong>.</li>
-        <li>Connecte ton compte Microsoft (celui qui possède Minecraft Java).</li>
+        <li>Au premier démarrage, choisis ta région, connecte ton compte Microsoft (celui qui possède Minecraft Java), puis règle les graphismes du jeu et la musique.</li>
         <li>Clique sur <strong>JOUER</strong>. La première installation est longue, les suivantes sont rapides.</li>
       </ol>
       <p class="muted" style="margin-top:12px;">Sans le launcher : installe <a data-curseforge-link href="https://www.curseforge.com/minecraft/modpacks/better-mc-bmc6" target="_blank" rel="noopener">Better MC [BMC6]</a> avec CurseForge, puis ajoute <code>terrecommune.mintservers.fr</code>.</p>
+    </section>
+
+    <section class="card reveal">
+      <h2>Redémarrage de chaque nuit</h2>
+      <p>Le serveur redémarre tous les jours à <strong>3h, heure suisse</strong>. Le launcher te prévient avant, à l’heure de chez toi. Si tu joues à ce moment-là, mets-toi à l’abri.</p>
     </section>
 
     <section class="grid two-col">
@@ -69,13 +75,18 @@
         </ul>
       </section>
     </section>
+
+    <section class="card reveal">
+      <h2>Un bug ?</h2>
+      <p>Dans le launcher, ouvre <strong>Aide</strong> et décris ce qui s’est passé. Tu peux joindre une capture d’écran avant d’envoyer le rapport au staff.</p>
+    </section>
   </main>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
   <footer class="footer">
     <div class="footer-inner">
       <span>Terre Commune — Better MC [BMC6] (NeoForge 26.1.2)</span>
-      <span id="site-version" class="version-note">Version Bêta v0.9</span>
+      <span id="site-version" class="version-note">Version v1.0</span>
     </div>
   </footer>
   <script src="../scripts/config.js" defer></script>
