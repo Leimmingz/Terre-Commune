@@ -1,0 +1,22 @@
+# Envoie sur Discord les actualités programmées, même quand aucun PC n'est allumé.
+# Le jeton du bot est le secret DISCORD_BOT du dépôt ; le salon est dans discord-salon.json.
+name: Actualités sur Discord
+on:
+  push:
+    paths: [actualites.json, discord-salon.json]
+  schedule:
+    - cron: '3-59/10 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: discord
+jobs:
+  envoyer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node .github/discord.mjs
+        env:
+          DISCORD_BOT: ${{ secrets.DISCORD_BOT }}
+          GH_TOKEN: ${{ github.token }}
