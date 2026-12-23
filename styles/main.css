@@ -361,3 +361,57 @@ ol { margin: 0; padding-left: 20px; display: grid; gap: 8px; }
 .card a:not(.btn) { color: var(--accent-strong); }
 .link-card { text-decoration: none; }
 .banner { object-position: center 85%; }
+
+/* Téléphone : un tableau large défile dans sa carte au lieu d'élargir la page. */
+.container { grid-template-columns: minmax(0, 1fr); }
+.container > * { min-width: 0; }
+
+/* Chargements : même petit rond que dans le launcher. */
+.spinner {
+  display: inline-block;
+  width: 0.9em;
+  height: 0.9em;
+  margin-right: 6px;
+  vertical-align: -0.1em;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+button .spinner, .btn .spinner { margin-right: 0; }
+button:disabled { cursor: progress; opacity: 0.75; transform: none; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.load-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 400;
+  width: 100%;
+  height: 3px;
+  background: var(--accent-strong);
+  transform-origin: left;
+  animation: load-bar 6s cubic-bezier(0.1, 0.7, 0.2, 1) forwards;
+}
+@keyframes load-bar { from { transform: scaleX(0.05); } to { transform: scaleX(0.95); } }
+
+/* Le repère de la page active glisse d'un onglet à l'autre. */
+.nav a { position: relative; }
+.nav a[aria-current="page"] { background: none; }
+.nav a[aria-current="page"]::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 10px;
+  background: rgba(95, 163, 106, 0.22);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  .nav a[aria-current="page"]::before { view-transition-name: nav-pill; }
+  ::view-transition-group(nav-pill) { animation-duration: 0.3s; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .load-bar { animation: none; }
+  .spinner { animation-duration: 2s; }
+}

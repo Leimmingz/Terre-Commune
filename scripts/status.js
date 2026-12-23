@@ -44,8 +44,32 @@
 
   refreshBtn?.addEventListener("click", () => refreshStatus());
 
+  const spinner = '<span class="spinner" aria-hidden="true"></span>';
+  let running = false;
+
   async function refreshStatus() {
-    badge.textContent = "Vérification...";
+    if (running) return;
+    running = true;
+    if (refreshBtn) {
+      refreshBtn.disabled = true;
+      refreshBtn.innerHTML = `${spinner}Actualisation…`;
+    }
+    // Une demi-seconde au moins : une réponse immédiate passerait inaperçue.
+    const minimum = new Promise((done) => setTimeout(done, 600));
+    try {
+      await check(minimum);
+    } finally {
+      running = false;
+      if (refreshBtn) {
+        refreshBtn.disabled = false;
+        refreshBtn.textContent = "Actualiser";
+      }
+    }
+  }
+
+  async function check(minimum) {
+    badge.innerHTML = `${spinner}Vérification…`;
+    if (countEl) countEl.innerHTML = `${spinner}joueurs`;
     badge.className = "badge pending";
     clearError();
 
@@ -55,8 +79,10 @@
     try {
       const res = await fetch(apiUrl, { cache: "no-store", signal: controller.signal });
       clearTimeout(timer);
+      await minimum;
       if (!res.ok) {
         badge.textContent = "Erreur API";
+        if (countEl) countEl.textContent = "-- / -- joueurs";
         badge.className = "badge warn";
         setError("ERR_HTTP", `Réponse HTTP ${res.status}`, "MCStatus.io a renvoyé un statut inattendu.");
         return;
@@ -90,6 +116,8 @@
       }
     } catch (err) {
       clearTimeout(timer);
+      await minimum;
+      if (countEl) countEl.textContent = "-- / -- joueurs";
       const isTimeout = err && err.name === "AbortError";
       badge.textContent = isTimeout ? "Délai dépassé" : "Statut indisponible";
       badge.className = "badge offline";
