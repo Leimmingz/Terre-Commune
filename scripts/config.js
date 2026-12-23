@@ -19,7 +19,7 @@ window.TERRE_COMMUNE_CONFIG = {
     mcstatus: "https://s.mcstatus.io/terre-commune-statut"
   },
   launcher: {
-    version: "1.4.0",
+    version: "1.5.0",
     download: "https://github.com/Leimmingz/Terre-Commune/releases/latest/download/TerreCommune.Launcher.exe"
   },
   modules: {

@@ -52,30 +52,52 @@ else if (!token || !/^\d{17,20}$/.test(salon)) {
     sha = saved.content.sha
   }
 
+  // Les actualités publiées ensemble partent dans le même message. Discord en limite
+  // un à 10 cartes et 6000 caractères : au-delà, on en fait un deuxième.
+  const describe = (item) => {
+    const link = item.link ? `\n\n[${item.link.label.replace(/[[\]]/g, '')}](${item.link.url})` : ''
+    return `${item.text}${link}`
+  }
+  const groups = []
+  let size = 0
   for (const item of due) {
-    const key = `${item.id}|${item.envoi}`
-    if (sent.includes(key)) continue
+    if (sent.includes(`${item.id}|${item.envoi}`)) continue
+    const length = item.title.length + describe(item).length
+    const last = groups.at(-1)
+    if (last && last[0].envoi === item.envoi && last.length < 10 && size + length <= 5800) {
+      last.push(item)
+      size += length
+    } else {
+      groups.push([item])
+      size = length
+    }
+  }
+
+  for (const group of groups) {
+    const titles = group.map((item) => item.title).join(', ')
     // Noté avant l'envoi : mieux vaut un message manquant que le même toutes les dix minutes.
-    sent.push(key)
+    sent.push(...group.map((item) => `${item.id}|${item.envoi}`))
     await remember()
     const form = new FormData()
-    const link = item.link ? `\n\n[${item.link.label.replace(/[[\]]/g, '')}](${item.link.url})` : ''
-    const embed = { title: item.title, description: `${item.text}${link}`, color: COLORS[item.kind] }
-    if (/^actus\/[\w-]+\.jpg$/.test(item.image ?? '')) {
-      form.set('files[0]', new Blob([readFileSync(item.image)], { type: 'image/jpeg' }), 'image.jpg')
-      embed.image = { url: 'attachment://image.jpg' }
-    }
-    form.set('payload_json', JSON.stringify({ allowed_mentions: { parse: [] }, embeds: [embed] }))
+    const embeds = group.map((item, i) => {
+      const embed = { title: item.title, description: describe(item), color: COLORS[item.kind] }
+      if (/^actus\/[\w-]+\.jpg$/.test(item.image ?? '')) {
+        form.set(`files[${i}]`, new Blob([readFileSync(item.image)], { type: 'image/jpeg' }), `image${i}.jpg`)
+        embed.image = { url: `attachment://image${i}.jpg` }
+      }
+      return embed
+    })
+    form.set('payload_json', JSON.stringify({ allowed_mentions: { parse: [] }, embeds }))
     const res = await fetch(`${DISCORD}/channels/${salon}/messages`, {
       method: 'POST',
       headers: { Authorization: `Bot ${token}` },
       body: form
     })
     if (!res.ok) {
-      sent.pop()
+      sent.splice(-group.length)
       await remember()
-      throw new Error(`Discord a refusé « ${item.title} » (HTTP ${res.status}).`)
+      throw new Error(`Discord a refusé « ${titles} » (HTTP ${res.status}).`)
     }
-    console.log(`Envoyé : ${item.title}`)
+    console.log(`Envoyé : ${titles}`)
   }
 }
