@@ -1,19 +1,43 @@
 {
-  "actualites": [],
+  "actualites": [
+    {
+      "id": "62af1358-f148-4598-87c6-25daae1297f3",
+      "kind": "bientot",
+      "title": "Une prochaine mise a jour de correction et ajout arrive 1.5.0",
+      "text": "",
+      "date": "2026-12-23",
+      "envoi": "2026-12-23T01:20:24.957Z"
+    }
+  ],
   "toutes": [
+    {
+      "id": "bienvenue",
+      "kind": "info",
+      "title": "Les actualités arrivent !",
+      "text": "Les nouveautés du serveur, les mods ajoutés et les prochaines mises à jour s’affichent ici.",
+      "date": "2026-12-23",
+      "end": "2026-12-25T23:00:00.000Z"
+    },
     {
       "id": "5e7f6744-d99e-4433-b5ce-5596eb4bcccc",
       "kind": "maj",
       "title": "La 1.4.0 vient d'arriver",
       "text": "- Des actualités sur la page Jouer : nouveaux mods, prochaines mises à jour et événements, avec images\n- Les mêmes actualités sur le site\n(image d'exemple)",
       "date": "2026-12-23",
+      "end": "2026-12-25T23:00:00.000Z",
       "envoi": "2026-12-23T01:16:09.049Z",
-      "launcher": false,
-      "site": false,
       "image": "actus/5e7f6744-d99e-4433-b5ce-5596eb4bcccc-1797986822646.jpg",
       "images": [
         "actus/5e7f6744-d99e-4433-b5ce-5596eb4bcccc-1797986822646.jpg"
       ]
+    },
+    {
+      "id": "62af1358-f148-4598-87c6-25daae1297f3",
+      "kind": "bientot",
+      "title": "Une prochaine mise a jour de correction et ajout arrive 1.5.0",
+      "text": "",
+      "date": "2026-12-23",
+      "envoi": "2026-12-23T01:20:24.957Z"
     }
   ]
 }
