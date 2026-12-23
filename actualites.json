@@ -1,43 +1,23 @@
 {
-  "actualites": [
-    {
-      "id": "62af1358-f148-4598-87c6-25daae1297f3",
-      "kind": "bientot",
-      "title": "Une prochaine mise a jour de correction et ajout arrive 1.5.0",
-      "text": "",
-      "date": "2026-12-23",
-      "envoi": "2026-12-23T01:20:24.957Z"
-    }
-  ],
+  "actualites": [],
   "toutes": [
-    {
-      "id": "bienvenue",
-      "kind": "info",
-      "title": "Les actualités arrivent !",
-      "text": "Les nouveautés du serveur, les mods ajoutés et les prochaines mises à jour s’affichent ici.",
-      "date": "2026-12-23",
-      "end": "2026-12-25T23:00:00.000Z"
-    },
     {
       "id": "5e7f6744-d99e-4433-b5ce-5596eb4bcccc",
       "kind": "maj",
-      "title": "La 1.4.0 vient d'arriver",
-      "text": "- Des actualités sur la page Jouer : nouveaux mods, prochaines mises à jour et événements, avec images\n- Les mêmes actualités sur le site\n(image d'exemple)",
+      "title": "Nouveau souffle sur le launcher (1.5.0)",
+      "text": "- Feuilleter jusqu'à 5 captures par actu sans quitter l'écran\n- Repérer d'un coup d'œil ce qui n'a pas encore été lu\n- Garde-fous sur les actions sensibles + liens fluides 7 jours\n\n- Pour le patch note entier aller sur le discord\n\n(Je disparai le 26.12 de vos écran)",
       "date": "2026-12-23",
       "end": "2026-12-25T23:00:00.000Z",
-      "envoi": "2026-12-23T01:16:09.049Z",
-      "image": "actus/5e7f6744-d99e-4433-b5ce-5596eb4bcccc-1797986822646.jpg",
+      "link": {
+        "label": "Rejoindre le discord",
+        "url": "https://discord.gg/aHd763hR8h"
+      },
+      "envoi": "2026-12-23T01:38:37.535Z",
+      "image": "actus/5e7f6744-d99e-4433-b5ce-5596eb4bcccc-1797989917536-0.jpg",
       "images": [
-        "actus/5e7f6744-d99e-4433-b5ce-5596eb4bcccc-1797986822646.jpg"
+        "actus/5e7f6744-d99e-4433-b5ce-5596eb4bcccc-1797989917536-0.jpg",
+        "actus/5e7f6744-d99e-4433-b5ce-5596eb4bcccc-1797989917537-1.jpg"
       ]
-    },
-    {
-      "id": "62af1358-f148-4598-87c6-25daae1297f3",
-      "kind": "bientot",
-      "title": "Une prochaine mise a jour de correction et ajout arrive 1.5.0",
-      "text": "",
-      "date": "2026-12-23",
-      "envoi": "2026-12-23T01:20:24.957Z"
     }
   ]
 }
