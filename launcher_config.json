@@ -1,5 +1,5 @@
 {
-  "announcement": {"enabled":true,"message":"Une mise a jour vas étre re publier pour cause de bug et de mauvais implémentation des nouveauté actuelle (1.2.1)","color":"warn","until":"2026-12-23T00:12:20.091Z"},
+  "announcement": {"enabled":true,"message":"Marie est belle","color":"warn","until":"2026-12-23T23:25:34.751Z"},
   "web": { "url": "https://leimmingz.github.io/Terre-Commune/", "label": "Portail Terre Commune" },
   "events": [],
   "discord": { "app_id": "1584669680335847556" },
