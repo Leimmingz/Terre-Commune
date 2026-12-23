@@ -1,0 +1,11 @@
+{
+  "actualites": [
+    {
+      "id": "bienvenue",
+      "kind": "info",
+      "title": "Les actualités arrivent",
+      "text": "Les nouveautés du serveur, les mods ajoutés et les prochaines mises à jour s’affichent ici.",
+      "date": "2026-12-23"
+    }
+  ]
+}
