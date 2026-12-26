@@ -4,21 +4,19 @@
     {
       "id": "5e7f6744-d99e-4433-b5ce-5596eb4bcccc",
       "kind": "maj",
-      "title": "Nouveau souffle sur le launcher (1.5.0)",
-      "text": "- Feuilleter jusqu'à 5 captures par actu sans quitter l'écran\n- Repérer d'un coup d'œil ce qui n'a pas encore été lu\n- Garde-fous sur les actions sensibles + liens fluides 7 jours\n\n- Pour le patch note entier aller sur le discord\n\n(Je disparai le 26.12 de vos écran)",
-      "date": "2026-12-23",
-      "end": "2026-12-25T23:00:00.000Z",
+      "title": "1.6.0 : un lancement qui suit ton PC.",
+      "text": "- Pleine image, menu icônes & étapes de boot visibles\n- Auto-réglage mémoire/graphismes + Jouer réactif après scan\n\n- Pour le patch note entier aller sur le discord\n\n(Je disparai le 26.12 de vos écran)",
+      "date": "2026-12-26",
+      "end": "2026-12-28T23:00:00.000Z",
       "link": {
         "label": "Rejoindre le discord",
         "url": "https://discord.gg/aHd763hR8h"
       },
       "envoi": "2026-12-23T23:14:27.209Z",
-      "launcher": false,
-      "site": false,
-      "image": "actus/5e7f6744-d99e-4433-b5ce-5596eb4bcccc-1797989917536-0.jpg",
+      "image": "actus/5e7f6744-d99e-4433-b5ce-5596eb4bcccc-1798280348693-0.jpg",
       "images": [
-        "actus/5e7f6744-d99e-4433-b5ce-5596eb4bcccc-1797989917536-0.jpg",
-        "actus/5e7f6744-d99e-4433-b5ce-5596eb4bcccc-1797989917537-1.jpg"
+        "actus/5e7f6744-d99e-4433-b5ce-5596eb4bcccc-1798280348693-0.jpg",
+        "actus/5e7f6744-d99e-4433-b5ce-5596eb4bcccc-1798280348694-1.jpg"
       ]
     }
   ]
