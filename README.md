@@ -2,7 +2,7 @@
 
 # Terre Commune
 
-**Serveur Minecraft communautaire — Better MC [BMC6], Minecraft 26.1.2, NeoForge**
+**Serveur Minecraft communautaire — SteamPunk, Minecraft 1.20.1, Forge 47.4.20**
 
 [Site](https://leimmingz.github.io/Terre-Commune/) · [Télécharger le launcher](https://github.com/Leimmingz/Terre-Commune/releases/latest/download/TerreCommune.Launcher.exe) · [Discord](https://discord.gg/aHd763hR8h) · [Statut](https://s.mcstatus.io/terre-commune-statut)
 

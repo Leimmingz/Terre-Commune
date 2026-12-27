@@ -101,7 +101,7 @@
             : "Joueurs en ligne : aucun pseudo exposé (query/liste masquée)";
         }
 
-        const ver = data.version?.name_clean || data.version?.name_raw || server.loader || "BMC6";
+        const ver = data.version?.name_clean || data.version?.name_raw || server.loader || "1.20.1";
         const now = new Date().toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" });
         if (metaEl) metaEl.textContent = `Version détectée : ${ver} · Dernière vérif : ${now}`;
         if (motdEl) motdEl.textContent = data.motd?.clean || "";

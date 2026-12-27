@@ -8,18 +8,18 @@ window.TERRE_COMMUNE_CONFIG = {
   },
   server: {
     ip: "terrecommune.mintservers.fr",
-    modpack: "Better MC [BMC6]",
-    loader: "NeoForge 26.1.2",
+    modpack: "SteamPunk",
+    loader: "Forge 1.20.1",
     refreshIntervalMs: 60000,
     requestTimeoutMs: 8000
   },
   links: {
     discord: "https://discord.gg/aHd763hR8h",
-    curseforge: "https://www.curseforge.com/minecraft/modpacks/better-mc-bmc6",
+    curseforge: "https://github.com/Leimmingz/Terre-Commune/releases/download/modpack/TerreCommune.mrpack",
     mcstatus: "https://s.mcstatus.io/terre-commune-statut"
   },
   launcher: {
-    version: "1.6.0",
+    version: "1.7.0",
     download: "https://github.com/Leimmingz/Terre-Commune/releases/latest/download/TerreCommune.Launcher.exe"
   },
   modules: {
