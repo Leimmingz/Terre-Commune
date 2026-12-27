@@ -1,5 +1,5 @@
 {
-  "announcement": {"enabled":true,"message":"Marie est belle","color":"warn","until":"2026-12-23T23:25:34.751Z"},
+  "announcement": {"enabled":true,"message":"Nouveau modpack : Terre Commune passe sur SteamPunk ! Pensez à relancer votre launcher pour récupérer la mise à jour.","color":"warn","until":"2026-12-27T18:24:18.267Z"},
   "web": { "url": "https://leimmingz.github.io/Terre-Commune/", "label": "Portail Terre Commune" },
   "events": [],
   "discord": { "app_id": "1584669680335847556" },

@@ -1,22 +1,29 @@
 {
-  "actualites": [],
+  "actualites": [
+    {
+      "id": "ae793e07-3832-42cb-a04d-b68bd74bd744",
+      "kind": "maj",
+      "title": "Grand changement de modpack : bienvenue sur SteamPunk !",
+      "text": "Changement de cap pour Terre Commune ! On laisse Better MC de côté pour passer sur SteamPunk [LPS] (Forge 1.20.1).\n\nAu programme :\n\nIngénierie & transport avec Create, des trains à vapeur, des usines mécaniques et des dirigeables.\n\nExploration & dimensions (Twilight Forest, Aether, Blue Skies, BetterEnd et Ad Astra pour aller jusqu'à l'espace sans tomber dans la SF lourde).\n\nConstruction, agriculture & faune enrichies (Farmer's Delight, Chipped, Handcrafted, Alex's Mobs et Naturalist).\n\nOn a retiré quelques mécaniques pénibles (température, oxygène en grotte et armes à feu modernes) pour garder une expérience fluide et accessible à tous, même sur les configs modestes.\n\nComment rejoindre ? Lancez simplement le launcher : la base et les mises à jour du serveur se téléchargent automatiquement via AutoModPack.",
+      "date": "2026-12-27",
+      "envoi": "2026-12-27T17:54:18.260Z",
+      "image": "actus/ae793e07-3832-42cb-a04d-b68bd74bd744-1798394058264-0.jpg",
+      "images": [
+        "actus/ae793e07-3832-42cb-a04d-b68bd74bd744-1798394058264-0.jpg"
+      ]
+    }
+  ],
   "toutes": [
     {
-      "id": "5e7f6744-d99e-4433-b5ce-5596eb4bcccc",
+      "id": "ae793e07-3832-42cb-a04d-b68bd74bd744",
       "kind": "maj",
-      "title": "1.6.0 : un lancement qui suit ton PC.",
-      "text": "- Pleine image, menu icônes & étapes de boot visibles\n- Auto-réglage mémoire/graphismes + Jouer réactif après scan\n\n- Pour le patch note entier aller sur le discord\n\n(Je disparai le 29.12 de vos écran)",
-      "date": "2026-12-26",
-      "end": "2026-12-28T23:00:00.000Z",
-      "link": {
-        "label": "Rejoindre le discord",
-        "url": "https://discord.gg/aHd763hR8h"
-      },
-      "envoi": "2026-12-26T10:23:17.065Z",
-      "image": "actus/5e7f6744-d99e-4433-b5ce-5596eb4bcccc-1798280348693-0.jpg",
+      "title": "Grand changement de modpack : bienvenue sur SteamPunk !",
+      "text": "Changement de cap pour Terre Commune ! On laisse Better MC de côté pour passer sur SteamPunk [LPS] (Forge 1.20.1).\n\nAu programme :\n\nIngénierie & transport avec Create, des trains à vapeur, des usines mécaniques et des dirigeables.\n\nExploration & dimensions (Twilight Forest, Aether, Blue Skies, BetterEnd et Ad Astra pour aller jusqu'à l'espace sans tomber dans la SF lourde).\n\nConstruction, agriculture & faune enrichies (Farmer's Delight, Chipped, Handcrafted, Alex's Mobs et Naturalist).\n\nOn a retiré quelques mécaniques pénibles (température, oxygène en grotte et armes à feu modernes) pour garder une expérience fluide et accessible à tous, même sur les configs modestes.\n\nComment rejoindre ? Lancez simplement le launcher : la base et les mises à jour du serveur se téléchargent automatiquement via AutoModPack.",
+      "date": "2026-12-27",
+      "envoi": "2026-12-27T17:54:18.260Z",
+      "image": "actus/ae793e07-3832-42cb-a04d-b68bd74bd744-1798394058264-0.jpg",
       "images": [
-        "actus/5e7f6744-d99e-4433-b5ce-5596eb4bcccc-1798280348693-0.jpg",
-        "actus/5e7f6744-d99e-4433-b5ce-5596eb4bcccc-1798280348694-1.jpg"
+        "actus/ae793e07-3832-42cb-a04d-b68bd74bd744-1798394058264-0.jpg"
       ]
     }
   ]
