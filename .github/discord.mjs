@@ -8,7 +8,9 @@ import { readFileSync } from 'node:fs'
 const { DISCORD_BOT: token, GH_TOKEN, GITHUB_REPOSITORY: repo, GITHUB_SHA } = process.env
 const API = process.env.GITHUB_API_URL ?? 'https://api.github.com'
 const DISCORD = process.env.DISCORD_API_URL ?? 'https://discord.com/api/v10'
-const salon = JSON.parse(readFileSync('discord-salon.json', 'utf8')).salon
+const { salon, roleActus } = JSON.parse(readFileSync('discord-salon.json', 'utf8'))
+// Le rôle prévenu à chaque actualité (facultatif). Lui seul peut être mentionné.
+const ping = /^\d{17,20}$/.test(roleActus ?? '') ? roleActus : null
 const BRANCH = 'etat-discord'
 const STATE = 'discord-envoyes.json'
 // Au-delà d'un jour de retard, on n'annonce plus : ce ne serait plus une nouvelle.
@@ -87,7 +89,7 @@ else if (!token || !/^\d{17,20}$/.test(salon)) {
       }
       return embed
     })
-    form.set('payload_json', JSON.stringify({ allowed_mentions: { parse: [] }, embeds }))
+    form.set('payload_json', JSON.stringify({ content: ping ? `<@&${ping}>` : undefined, allowed_mentions: { parse: [], roles: ping ? [ping] : [] }, embeds }))
     const res = await fetch(`${DISCORD}/channels/${salon}/messages`, {
       method: 'POST',
       headers: { Authorization: `Bot ${token}` },

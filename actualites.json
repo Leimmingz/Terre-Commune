@@ -1,30 +1,53 @@
 {
-  "actualites": [
-    {
-      "id": "ae793e07-3832-42cb-a04d-b68bd74bd744",
-      "kind": "maj",
-      "title": "Grand changement de modpack : bienvenue sur SteamPunk !",
-      "text": "Changement de cap pour Terre Commune ! On laisse Better MC de côté pour passer sur SteamPunk [LPS] (Forge 1.20.1).\n\nAu programme :\n\nIngénierie & transport avec Create, des trains à vapeur, des usines mécaniques et des dirigeables.\n\nExploration & dimensions (Twilight Forest, Aether, Blue Skies, BetterEnd et Ad Astra pour aller jusqu'à l'espace sans tomber dans la SF lourde).\n\nConstruction, agriculture & faune enrichies (Farmer's Delight, Chipped, Handcrafted, Alex's Mobs et Naturalist).\n\nOn a retiré quelques mécaniques pénibles (température, oxygène en grotte et armes à feu modernes) pour garder une expérience fluide et accessible à tous, même sur les configs modestes.\n\nComment rejoindre ? Lancez simplement le launcher : la base et les mises à jour du serveur se téléchargent automatiquement via AutoModPack.",
-      "date": "2026-12-27",
-      "envoi": "2026-12-27T17:54:18.260Z",
-      "image": "actus/ae793e07-3832-42cb-a04d-b68bd74bd744-1798394058264-0.jpg",
-      "images": [
-        "actus/ae793e07-3832-42cb-a04d-b68bd74bd744-1798394058264-0.jpg"
-      ]
-    }
-  ],
+  "actualites": [],
   "toutes": [
     {
-      "id": "ae793e07-3832-42cb-a04d-b68bd74bd744",
+      "id": "d2de6d49-a77b-4d3e-8d4d-90eabcf9918e",
       "kind": "maj",
-      "title": "Grand changement de modpack : bienvenue sur SteamPunk !",
-      "text": "Changement de cap pour Terre Commune ! On laisse Better MC de côté pour passer sur SteamPunk [LPS] (Forge 1.20.1).\n\nAu programme :\n\nIngénierie & transport avec Create, des trains à vapeur, des usines mécaniques et des dirigeables.\n\nExploration & dimensions (Twilight Forest, Aether, Blue Skies, BetterEnd et Ad Astra pour aller jusqu'à l'espace sans tomber dans la SF lourde).\n\nConstruction, agriculture & faune enrichies (Farmer's Delight, Chipped, Handcrafted, Alex's Mobs et Naturalist).\n\nOn a retiré quelques mécaniques pénibles (température, oxygène en grotte et armes à feu modernes) pour garder une expérience fluide et accessible à tous, même sur les configs modestes.\n\nComment rejoindre ? Lancez simplement le launcher : la base et les mises à jour du serveur se téléchargent automatiquement via AutoModPack.",
-      "date": "2026-12-27",
-      "envoi": "2026-12-27T17:54:18.260Z",
-      "image": "actus/ae793e07-3832-42cb-a04d-b68bd74bd744-1798394058264-0.jpg",
+      "title": "Launcher 1.9.0 : mets-le à jour",
+      "text": "Le launcher a changé de look : gris sombre, un seul vert et un menu flottant. Tu peux maintenant régler la distance d'affichage et les shaders séparément, et les profils graphiques sont plus légers (6, 8 ou 12 chunks).\n\nImportant : avec une version plus ancienne que la 1.9, tes rapports de bug ne nous arrivent plus. Mets à jour avant d'en envoyer un.",
+      "date": "2026-12-30",
+      "end": "2027-01-01T05:26:00.000Z",
+      "envoi": "2026-12-30T05:29:55.895Z",
+      "image": "actus/d2de6d49-a77b-4d3e-8d4d-90eabcf9918e-1798608595896-0.jpg",
       "images": [
-        "actus/ae793e07-3832-42cb-a04d-b68bd74bd744-1798394058264-0.jpg"
+        "actus/d2de6d49-a77b-4d3e-8d4d-90eabcf9918e-1798608595896-0.jpg"
       ]
+    },
+    {
+      "id": "b69bebc8-e596-40fa-aec8-db7b49822519",
+      "kind": "maj",
+      "title": "Métiers et écus",
+      "text": "Choisis un métier, gagne des écus, puis dépense-les au marché ou échange avec les autres joueurs. Tu peux aussi vendre à l'Hôtel de ville, avec un plafond par jour.",
+      "date": "2026-12-30",
+      "end": "2027-01-01T05:28:00.000Z",
+      "envoi": "2026-12-30T05:29:55.895Z",
+      "image": "actus/b69bebc8-e596-40fa-aec8-db7b49822519-1798608595897-0.jpg",
+      "images": [
+        "actus/b69bebc8-e596-40fa-aec8-db7b49822519-1798608595897-0.jpg"
+      ]
+    },
+    {
+      "id": "15ac215b-fa05-4568-a164-a154a4967c5d",
+      "kind": "info",
+      "title": "Gardien arrive sur le Discord",
+      "text": "Terre Commune a son propre bot. Il gère les niveaux, les événements, les sondages, les concours, les suggestions et les anniversaires. Tape /aide pour voir ce qu'il sait faire, ou /agenda pour les prochains événements.",
+      "date": "2026-12-30",
+      "end": "2027-01-01T05:27:00.000Z",
+      "envoi": "2026-12-30T05:29:55.895Z",
+      "image": "actus/15ac215b-fa05-4568-a164-a154a4967c5d-1798608595897-0.jpg",
+      "images": [
+        "actus/15ac215b-fa05-4568-a164-a154a4967c5d-1798608595897-0.jpg"
+      ]
+    },
+    {
+      "id": "927d44fe-0557-495e-9a1a-0eaeb2ee3483",
+      "kind": "info",
+      "title": "Choisis tes notifications",
+      "text": "Prends le rôle 📢 Annonces pour être prévenu des actualités, et 📋 Patch Note pour les mises à jour du launcher. Si tu ne veux pas de ping, ne les prends pas.",
+      "date": "2026-12-30",
+      "end": "2027-01-01T05:29:00.000Z",
+      "envoi": "2026-12-30T05:29:55.895Z"
     }
   ]
 }
