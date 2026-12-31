@@ -1,8 +1,8 @@
 {
-  "announcement": {"enabled":true,"message":"Nouveau modpack : Terre Commune passe sur SteamPunk ! Pensez à relancer votre launcher pour récupérer la mise à jour.","color":"warn","until":"2026-12-27T18:24:18.267Z"},
+  "announcement": {"enabled":false,"message":"","color":"warn"},
   "web": { "url": "https://leimmingz.github.io/Terre-Commune/", "label": "Portail Terre Commune" },
   "events": [],
-  "discord": { "app_id": "1584669680335847556" },
+  "discord": { "app_id": "1588006367623389266" },
   "whats_new": [],
   "anticheat": { "mode": "block", "blocked_mods": [], "allowed_mods": [] },
   "server": { "host": "terrecommune.mintservers.fr", "port": 25565, "display_name": "Terre Commune" },
