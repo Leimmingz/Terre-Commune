@@ -3,16 +3,6 @@
   const site = cfg.site || {};
   const links = cfg.links || {};
 
-  const formattedVersion = `${site.stage ?? ""} ${site.number || "v1.0"}`.trim();
-  document.querySelectorAll("[data-version-label]").forEach((el) => {
-    el.textContent = formattedVersion;
-  });
-
-  const footerVersion = document.getElementById("site-version");
-  if (footerVersion) {
-    footerVersion.textContent = `Version ${formattedVersion}${site.note ? ` (${site.note})` : ""}`;
-  }
-
   document.querySelectorAll("[data-discord-link]").forEach((a) => {
     if (links.discord) a.href = links.discord;
   });

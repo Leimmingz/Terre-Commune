@@ -1,9 +1,6 @@
 window.TERRE_COMMUNE_CONFIG = {
   site: {
     name: "Terre Commune",
-    stage: "",
-    number: "v1.0",
-    note: "",
     url: "https://terrecommune.com/"
   },
   server: {
