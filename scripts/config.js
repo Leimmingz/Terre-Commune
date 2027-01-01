@@ -4,7 +4,7 @@ window.TERRE_COMMUNE_CONFIG = {
     stage: "",
     number: "v1.0",
     note: "",
-    url: "https://leimmingz.github.io/Terre-Commune/"
+    url: "https://terrecommune.com/"
   },
   server: {
     ip: "terrecommune.mintservers.fr",
